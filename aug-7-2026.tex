@@ -1,0 +1,245 @@
+%-------------------------
+% Resume in Latex
+% Author : Harshibar
+% Based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault} 
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - serif
+% \titleformat{\section}{
+%   \vspace{2pt} \scshape \raggedright\large % header section
+% }{}{0em}{}[\color{black} \titlerule \vspace{-5pt}]
+
+% TODO EBSERIES
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+% only for pdflatex
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Raisa Tathoi} \\ \vspace{5pt}
+    \small \faPhone* \texttt{403-827-9970} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{tathoi.raisa@gmail.com} \hspace{1pt} $|$ 
+    \hspace{1pt} \href{https://github.com/Raisa-Tathoi}{\myuline{GitHub}} $|$
+    \hspace{1pt} \href{https://www.linkedin.com/in/raisa-tathoi/}{\myuline{LinkedIn}}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages} {:  Python, Java, JavaScript, TypeScript, R, HTML/CSS}\vspace{2pt} \\
+     \textbf{ML/AI} {:  PyTorch, Hugging Face, ChromaDB, RAG pipelines, embeddings, local LLM deployment (Qwen 2.5)}\vspace{2pt} \\
+     \textbf{Framework \& Tools}     {: React, Vite, Node.js, FastAPI, Tailwind CSS, Java Swing, Git/GitHub, Figma, MaxQDA}
+    }}
+ \end{itemize}
+
+
+%-
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Research Associate | ML \& Qualitative Data Analysis}{Jun -- Aug 2026}
+      {University of Calgary}{}
+      \resumeItemListStart
+        \resumeItem{Analyzed 150+ interviews across 3 qualitative datasets on episodic volunteering in FLOSS communities and first-year software engineering education in MaxQDA}
+        \resumeItem{Designed a methodology for merging qualitative datasets, then did meta-analysis across the merged data to find new insights}
+         \resumeItem{Helped build a RAG pipeline that applied an existing codebook to uncoded interview data using human-coded documents as reference; outputs were validated against human-coded ground truth}
+        \resumeItem{Developed internal automation tools (XLSX parsers, card-sorting platform) adopted by 3 researchers, eliminating about 2 weeks of manual effort}
+        \resumeItem{Contributing to 2 papers in preparation on qualitative meta-analysis and first-year engineering education}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeSubheading
+          {Medical Study Chatbot} {May 2026 -- Present}
+          {Python, PyTorch, FastAPI, ChromaDB, Qwen 2.5 (local) | {\href{https://github.com/Raisa-Tathoi/med-jarvis}{\myuline{Working Repo}}}} {}
+          \resumeItemListStart
+            \resumeItem{RAG chatbot answering study questions grounded in medical textbook content}
+            \resumeItem{Implemented recursive chunking, embedding generation, ChromaDB vector storage and semantic retrieval}
+            \resumeItem{FastAPI backend serving a locally hosted model with no external API dependency}
+            \resumeItem{Increasing context beyond the initial chapter; React frontend in progress}
+          \resumeItemListEnd
+
+        \resumeSubheading
+          {Task Tracker} {Apr -- May 2026}
+          {React, Vite | {\href{https://tasky-dusky-omega.vercel.app}{\myuline{Live Demo}}}} {}
+          \resumeItemListStart
+            \resumeItem{Productivity web app with a live timer for focused work sessions}
+            \resumeItem{Editable weekly calendar timesheet plus daily and weekly activity charts}
+            \resumeItem{Client-side local session persistence}
+          \resumeItemListEnd
+          
+        \resumeSubheading
+          {Budget Tracking Cat | Academic Project} {Feb -- Apr 2026}
+          {Java, Swing, JSON} {}
+          \resumeItemListStart
+            \resumeItem{Desktop expense and income tracker featuring a virtual pet whose health reflects monthly balance}
+            \resumeItem{JSON persistence for saving and restoring data across sessions}
+            \resumeItem{Built test-first (TDD), designed for low coupling and clear abstraction boundaries}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+%
+
+%-----------Extracurricullars-----------
+
+\section{Extracurricullars}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {UI/UX \& Graphic Designer — Women in Computer Science Club, UBC }{May 2026 -- Present}
+      {Tailwind CSS, Figma}{}
+      \resumeItemListStart
+        \resumeItem{Leading redesign of the club website around a CS-themed visual identity}
+        \resumeItem{Building Figma and Canva prototypes with Tailwind CSS implementation demos}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section {EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of British Columbia, Vancouver}{Sept 2025 -- May 2029}
+      {Bachelor of Science in Data Science/Computer Science}{}
+      \begin{itemize} [leftmargin=0in, label={}]
+          \small{\item{
+        \textbf{Coursework}: Software Construction, Design Principles, Test-Driven Development, System Design, Discrete Mathematics}\vspace{2pt} \\
+        \textbf{Fall 2026}: Data Structures \& Algorithms, Computer Systems} 
+       \end{itemize}
+
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
